@@ -1,4 +1,4 @@
-# Full Harvest
+# Full Harvest Technologies
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,17 +64,17 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Full Harvest provides an agentic orchestration platform for the food supply chain, offering a deep dataset and network of North American fresh produce. The company leverages over a decade of market learning to deliver compliance, sourcing efficiency, and transaction insights, supporting buyers and suppliers through a SaaS solution. Full Harvest Technologies, Inc. operates at fullharvest.ai, delivering data-driven tools for the produce industry.
+Full Harvest Technologies provides an AI‑driven orchestration platform for the North American fresh produce supply chain. The company builds a data‑rich network that connects buyers, growers, and logistics providers, using its Demi assistant to automate pricing, availability, and compliance decisions. By aggregating market data, weather forecasts, freight information, and transactional history, Full Harvest aims to reduce waste, improve resilience, and accelerate procurement across the fragmented food industry.
 
-**Areas:** Company · FoodSupplyChain · DataPlatform · SaaS · Agriculture
+**Areas:** Company · Agriculture · Supply Chain · AI · Food Tech
 
-## Full Harvest on APIs.io
+## Full Harvest Technologies on APIs.io
 
-Everything profiled for Full Harvest is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/full-harvest/](https://apis.io/providers/full-harvest/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Full Harvest Technologies is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/full-harvest/](https://apis.io/providers/full-harvest/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (1)
 
-- [Full Harvest API](https://apis.io/apis/full-harvest/full-harvest-api/) — Full Harvest provides an agentic orchestration platform for the food supply chain via its SaaS solution.
+- [Full Harvest API](https://apis.io/apis/full-harvest/full-harvest-api/) — Full Harvest provides an AI‑driven orchestration platform for the fresh produce supply chain.
 
 ### Published properties
 
@@ -84,19 +84,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Full Harvest Domain Security](https://apis.io/security/full-harvest/full-harvest-domain-security/)
+- [Full Harvest Technologies Domain Security](https://apis.io/security/full-harvest/full-harvest-domain-security/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://fullharvest.ai/)
-- [Terms of service](https://fullharvest.ai/legal/terms)
-- [Privacy policy](https://fullharvest.ai/legal/privacy)
+- [Website](https://www.fullharvest.ai/)
+- [Terms of service](https://www.fullharvest.ai/legal/terms)
+- [Privacy policy](https://www.fullharvest.ai/legal/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 10.2** — minimal · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 10.1** — minimal · rubric 0.30.0 · scored 2026-12-02
 
 | Facet | Score |
 |---|---|
@@ -107,7 +107,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 27.7 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 4.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -123,7 +123,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -138,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/full-harvest/](https://apis.io/providers/full-harvest/).
 
@@ -146,7 +146,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Full Harvest: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Full Harvest Technologies: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
